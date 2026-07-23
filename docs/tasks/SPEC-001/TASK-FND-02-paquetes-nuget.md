@@ -59,7 +59,6 @@ Ninguno.
 
 ## 14. Restricciones
 - RG-1; versiones exactas (sin `*` ni rangos).
-- No añadir paquetes no listados.
 
 ## 15. Referencias a documentos fuente
 - `10-implementation-backlog.md` §3 (FND-02), §0.
