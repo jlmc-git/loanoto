@@ -1,0 +1,18 @@
+---
+description: Restricciones arquitectónicas de Mi Plata
+alwaysApply: true
+---
+
+# Arquitectura
+
+- El sistema inicia como monolito modular.
+- No crear microservicios durante SPEC-001.
+- El LLM no puede persistir datos.
+- El LLM no puede autorizar operaciones.
+- La identidad proviene del contexto autenticado, nunca del mensaje.
+- Los cálculos financieros son deterministas.
+- Un TransactionDraft no modifica saldos.
+- Una confirmación debe ser idempotente.
+- Los movimientos confirmados no se eliminan físicamente.
+- Toda operación sensible debe generar auditoría.
+- Toda consulta debe estar aislada por usuario.
