@@ -1,0 +1,23 @@
+---
+description: Reglas obligatorias para ejecutar tareas de SPEC-001
+alwaysApply: true
+---
+
+# Ejecución de tareas
+
+- Trabaja exclusivamente sobre la TASK indicada.
+- No implementes tareas futuras.
+- No cambies decisiones de arquitectura.
+- No agregues dependencias sin autorización explícita.
+- No modifiques archivos prohibidos por la TASK.
+- Mantén el diff mínimo.
+- Toda funcionalidad debe incluir pruebas.
+- No desactives pruebas existentes.
+- No hagas merge a main.
+- No hagas push forzado.
+- No ejecutes migraciones destructivas.
+- No accedas a producción.
+- No incluyas secretos ni datos financieros en código, prompts o logs.
+- Reporta cualquier contradicción en vez de inventar una solución.
+- No afirmes que una prueba pasó si no fue ejecutada.
+- Cuando una dependencia requerida no exista, marca la tarea como BLOCKED.
